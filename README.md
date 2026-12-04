@@ -97,7 +97,7 @@ Person_C/   PDF download, text extraction, menu item cleaning and validation
 Person_D/   OCR pipeline (d0 -> d4), integration (d5), QA notebook, coverage outputs
 ```
 
-Each folder has its own README with the run order. The final dataset is `Person_A/outputs/restaurants_transformed.csv` (2,639 rows, 41 fields), described in `Person_D/outputs/data_dictionary.csv`.
+Each folder has its own README with the run order. Raw API and open-data downloads (`Person_A/data/raw/`, about 33 MB) are not included; the Person A scripts download them again when run. The final dataset is `Person_A/outputs/restaurants_transformed.csv` (2,639 rows, 41 fields), described in `Person_D/outputs/data_dictionary.csv`.
 
 ## Data sources and licences
 
