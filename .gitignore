@@ -1,0 +1,34 @@
+# Python virtual environment and caches (never commit these)
+Person_A/code/.venv/
+.venv/
+__pycache__/
+*.pyc
+setup_log.txt
+
+# Windows / editor noise
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Person B (menu_scraper): generated files
+Person_B/menu_scraper/data/*
+!Person_B/menu_scraper/data/scrape_candidates.csv
+Person_B/menu_scraper/logs/
+
+# Person C: generated files
+Person_C/pdfs/
+Person_C/data_log.txt
+
+# Third-party menu content is used only to extract facts and is not redistributed
+Person_D/data/raw_images/
+Person_D/data/raw_pages/
+Person_D/outputs/*/raw_images/
+**/ocr_text.csv
+Person_C/output/pdf_extracted_text.csv
+
+# Raw API / open-data downloads: re-downloaded by Person_A/code scripts
+Person_A/data/raw/
